@@ -16,7 +16,7 @@ With lazy.nvim:
 
 ```lua
 {
-  "jcarley/rex-pytest", -- or dir = "~/Projects/lua/rex-pytest"
+  "jcarley/rex-pytest",
   opts = {},
   keys = {
     { "<leader>tf", "<cmd>RexPytestFile<cr>", desc = "pytest: file" },
